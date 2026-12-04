@@ -24,7 +24,7 @@
       <div class="page-head">
         <p class="eyebrow">02 / VIDEOS</p>
         <h1>影 · 视频作品</h1>
-        <p>共收录 33 支视频。点击封面即可在站内直接播放，无需扫码或跳转。</p>
+        <p>共收录 63 支视频，涵盖生活与观察、女性人物纪实、金融专题系列、青年消费与金融、音乐影像与 AI 科普系列。点击封面即可在站内直接播放，无需扫码或跳转。</p>
       </div>
 
       <div class="filters" id="filters" role="tablist" aria-label="视频分类"></div>
@@ -50,6 +50,10 @@
     <script>
       const VIDEOS = [
         // 生活与观察
+        { title: "买爆 Token，账却算不清：2026 中国企业 AI 真相调查", cat: "生活与观察", date: "2026-11-29", desc: "聚焦企业大量投入 AI 与 Token 之后，如何看清成本与回报。（AI 生成）", cover: "covers/ai-token-survey-2026.jpg", src: "media/ai-token-survey-2026.mp4" },
+        { title: "人死后意识会消散吗，还是会进入别的维度？（竖屏微剧场）", cat: "生活与观察", date: "2026-11-29", desc: "以竖屏微剧场的形式，呈现关于意识与生死的几种不同观点。（AI 生成）", cover: "covers/consciousness-after-death.jpg", src: "media/consciousness-after-death.mp4" },
+        { title: "中国有色金属行情有没有利好消息？2026 年 11 月纪实", cat: "生活与观察", date: "2026-11-26", desc: "梳理 2026 年 11 月有色金属市场的行情走势与相关动态。（AI 生成）", cover: "covers/nonferrous-metals-2026-11.jpg", src: "media/nonferrous-metals-2026-11.mp4" },
+        { title: "Claude、GPT、Gemini 怎么完美协同", cat: "生活与观察", date: "2026-11-26", desc: "介绍如何结合三款主流 AI 模型各自的长处，协同完成工作。（AI 生成）", cover: "covers/claude-gpt-gemini.jpg", src: "media/claude-gpt-gemini.mp4" },
         {
           title: "这届年轻人的三个账户：抠门 · 挥霍 · 攒金豆",
           cat: "生活与观察",
@@ -75,6 +79,7 @@
           src: "media/open-company.mp4"
         },
         // 音乐影像
+        { title: "翻过浪浪山 MV", cat: "音乐影像", date: "2026-11-24", desc: "以「翻过浪浪山」为主题创作的音乐影像作品。（AI 生成）", cover: "covers/langlangshan-mv.jpg", src: "media/langlangshan-mv.mp4" },
         {
           title: "我把生活种成光",
           cat: "音乐影像",
@@ -107,6 +112,34 @@
           cover: "covers/go-youth.jpg",
           src: "media/go-youth.mp4"
         },
+        // 女性人物纪实
+        { title: "爸爸每周问她「这周你失败了什么」：莎拉·布莱克利纪实", cat: "女性人物纪实", date: "2026-11-29", desc: "讲述 Spanx 创始人莎拉·布莱克利如何把失败当作成长的一部分。（AI 生成）", cover: "covers/women-sara-blakely.jpg", src: "media/women-sara-blakely.mp4" },
+        { title: "被拒绝 100 次后，她让人人都会做设计：梅拉妮·珀金斯纪实", cat: "女性人物纪实", date: "2026-11-28", desc: "讲述 Canva 联合创始人梅拉妮·珀金斯屡遭拒绝仍坚持创业的经历。（AI 生成）", cover: "covers/women-melanie-perkins.jpg", src: "media/women-melanie-perkins.mp4" },
+        { title: "拆遥控车的女孩，接下没人看好的摊子：苏姿丰纪实", cat: "女性人物纪实", date: "2026-11-28", desc: "回顾苏姿丰的成长经历，以及她执掌 AMD 后带领公司转型的历程。（AI 生成）", cover: "covers/women-lisa-su.jpg", src: "media/women-lisa-su.mp4" },
+        { title: "日薪 7 元的打工妹，56 岁再成女首富：周群飞纪实", cat: "女性人物纪实", date: "2026-11-28", desc: "讲述蓝思科技创始人周群飞从工厂打工到创业的人生经历。（AI 生成）", cover: "covers/women-zhou-qunfei.jpg", src: "media/women-zhou-qunfei.mp4" },
+        { title: "梅耶·马斯克：人生可以重开好几次", cat: "女性人物纪实", date: "2026-11-28", desc: "讲述梅耶·马斯克在人生不同阶段一次次重新出发的故事。（AI 生成）", cover: "covers/women-maye-musk.jpg", src: "media/women-maye-musk.mp4" },
+        // 金融专题系列 (EP01 - EP10)
+        { title: "EP01 · 通货膨胀与购买力缩水", cat: "金融专题系列", date: "2026-11", desc: "物价上涨时，手里的钱为什么会悄悄「变少」。（AI 生成）", cover: "covers/finance-ep01.jpg", src: "media/finance-ep01.mp4" },
+        { title: "EP02 · 央行降息与房贷重定价日", cat: "金融专题系列", date: "2026-11", desc: "央行降息后，房贷利率如何在重定价日随之调整。（AI 生成）", cover: "covers/finance-ep02.jpg", src: "media/finance-ep02.mp4" },
+        { title: "EP03 · 存款保险 50 万安全网", cat: "金融专题系列", date: "2026-11", desc: "存款保险制度如何为储户提供最高 50 万元的保障。（AI 生成）", cover: "covers/finance-ep03.jpg", src: "media/finance-ep03.mp4" },
+        { title: "EP04 · 打破刚兑与理财净值化", cat: "金融专题系列", date: "2026-11", desc: "银行理财告别「保本保收益」后，净值化意味着什么。（AI 生成）", cover: "covers/finance-ep04.jpg", src: "media/finance-ep04.mp4" },
+        { title: "EP05 · 大行定存破 2 与储蓄国债", cat: "金融专题系列", date: "2026-11", desc: "定期存款利率走低的背景下，储蓄国债与定存有何不同。（AI 生成）", cover: "covers/finance-ep05.jpg", src: "media/finance-ep05.mp4" },
+        { title: "EP06 · 巴菲特十年赌约与指数基金", cat: "金融专题系列", date: "2026-11", desc: "从巴菲特的十年赌约，看低成本指数基金的长期表现。（AI 生成）", cover: "covers/finance-ep06.jpg", src: "media/finance-ep06.mp4" },
+        { title: "EP07 · 美元潮汐与美联储加息", cat: "金融专题系列", date: "2026-11", desc: "美联储加息如何牵动全球资金流向与汇率变化。（AI 生成）", cover: "covers/finance-ep07.jpg", src: "media/finance-ep07.mp4" },
+        { title: "EP08 · 高股息、除权贴水与红利税", cat: "金融专题系列", date: "2026-11", desc: "投资高股息资产时需要了解的除权、贴水与红利税。（AI 生成）", cover: "covers/finance-ep08.jpg", src: "media/finance-ep08.mp4" },
+        { title: "EP09 · 房贷等额本息与等额本金", cat: "金融专题系列", date: "2026-11", desc: "对比两种房贷还款方式在月供与总利息上的差异。（AI 生成）", cover: "covers/finance-ep09.jpg", src: "media/finance-ep09.mp4" },
+        { title: "EP10 · 亏 50% 要赚 100%：回撤的数学", cat: "金融专题系列", date: "2026-11", desc: "为什么亏损之后，回本需要更大的涨幅。（AI 生成）", cover: "covers/finance-ep10.jpg", src: "media/finance-ep10.mp4" },
+        // 青年消费与金融 (EP01 - EP10)
+        { title: "EP01 · 奶茶为什么越卖越贵", cat: "青年消费与金融", date: "2026-11", desc: "从成本、品牌与定价策略看奶茶价格的变化。（AI 生成）", cover: "covers/youth-ep01.jpg", src: "media/youth-ep01.mp4" },
+        { title: "EP02 · 免息分期的隐形成本", cat: "青年消费与金融", date: "2026-11", desc: "看似免息的分期付款，背后可能存在的费用与消费影响。（AI 生成）", cover: "covers/youth-ep02.jpg", src: "media/youth-ep02.mp4" },
+        { title: "EP03 · 盲盒与谷子经济", cat: "青年消费与金融", date: "2026-11", desc: "盲盒与「谷子」（动漫周边）消费背后的心理与市场。（AI 生成）", cover: "covers/youth-ep03.jpg", src: "media/youth-ep03.mp4" },
+        { title: "EP04 · 大数据杀熟与算法定价", cat: "青年消费与金融", date: "2026-11", desc: "算法定价如何影响不同用户看到的价格。（AI 生成）", cover: "covers/youth-ep04.jpg", src: "media/youth-ep04.mp4" },
+        { title: "EP05 · 健身房年卡的现金流", cat: "青年消费与金融", date: "2026-11", desc: "从现金流的角度，看健身房年卡的商业模式。（AI 生成）", cover: "covers/youth-ep05.jpg", src: "media/youth-ep05.mp4" },
+        { title: "EP06 · 平替与消费分级", cat: "青年消费与金融", date: "2026-11", desc: "年轻人选择「平替」背后的消费分级趋势。（AI 生成）", cover: "covers/youth-ep06.jpg", src: "media/youth-ep06.mp4" },
+        { title: "EP07 · 直播间的价格魔术", cat: "青年消费与金融", date: "2026-11", desc: "直播带货中常见的定价与促销手法。（AI 生成）", cover: "covers/youth-ep07.jpg", src: "media/youth-ep07.mp4" },
+        { title: "EP08 · 拿铁因子与现金流漏斗", cat: "青年消费与金融", date: "2026-11", desc: "日常小额支出如何积少成多，影响储蓄。（AI 生成）", cover: "covers/youth-ep08.jpg", src: "media/youth-ep08.mp4" },
+        { title: "EP09 · 年轻人攒金豆的真相", cat: "青年消费与金融", date: "2026-11", desc: "年轻人小额购买黄金「攒金豆」的动因与注意事项。（AI 生成）", cover: "covers/youth-ep09.jpg", src: "media/youth-ep09.mp4" },
+        { title: "EP10 · 攒出第一个十万块", cat: "青年消费与金融", date: "2026-11", desc: "从预算到储蓄习惯，聊聊如何攒下第一个十万元。（AI 生成）", cover: "covers/youth-ep10.jpg", src: "media/youth-ep10.mp4" },
         // AI 科普系列 (EP01 - EP26)
         { title: "EP01 · 什么是大语言模型（LLM）", cat: "AI 科普系列", date: "2026-10", desc: "两分钟看懂大语言模型是怎么学会说话的。", cover: "covers/ep01.jpg", src: "media/ep01-llm-v2.mp4" },
         { title: "EP02 · 什么是 Token（词元）", cat: "AI 科普系列", date: "2026-10", desc: "AI 眼里的文字不是字，而是一个个切分好的 Token。", cover: "covers/ep02.jpg", src: "media/ep02-token-v2.mp4" },
@@ -136,7 +169,7 @@
         { title: "EP26 · 什么是 AI 内容检测（AI Detection）", cat: "AI 科普系列", date: "2026-11", desc: "文章、图片、视频真假难辨，检测技术是怎么找线索的？", cover: "covers/ep26.jpg", src: "media/ep26-ai-detection-v2.mp4" }
       ];
 
-      const CATS = ["全部", "生活与观察", "音乐影像", "AI 科普系列"];
+      const CATS = ["全部", "生活与观察", "女性人物纪实", "金融专题系列", "青年消费与金融", "音乐影像", "AI 科普系列"];
       const filtersEl = document.getElementById("filters");
       const gridEl = document.getElementById("video-grid");
       const modal = document.getElementById("modal");

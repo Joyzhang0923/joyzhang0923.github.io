@@ -1,0 +1,87 @@
+:root{
+  --paper:#f4ecd8; --paper2:#faf5e8; --ink:#2b2622; --ink2:#5d544b; --line:#c9b892;
+  --zhu:#b23a2b; --zhu-soft:#f3d9cf; --gold:#a8834a;
+  --lu:#2f7a4c; --quan:#b23a2b; --ke:#2c5b8c; --ji:#2b2622;
+  --font:"Songti SC","STSong","Noto Serif SC","Source Han Serif SC","SimSun","PingFang SC","Hiragino Sans GB","Microsoft YaHei",serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--font);line-height:1.75;
+  background-image:radial-gradient(rgba(120,90,40,.05) 1px,transparent 1px);background-size:5px 5px;}
+a{color:var(--zhu)}
+.hidden{display:none!important}
+.top{text-align:center;padding:36px 16px 8px}
+.top h1{margin:0;font-size:30px;letter-spacing:.18em;font-weight:700}
+.top h1::after{content:"";display:block;width:56px;height:3px;background:var(--zhu);margin:12px auto 0;border-radius:2px}
+.disclaimer{margin:10px 0 0;color:var(--zhu);font-size:14px;letter-spacing:.08em}
+main{max-width:1120px;margin:0 auto;padding:12px 16px 24px}
+.card{background:var(--paper2);border:1px solid var(--line);border-radius:6px;padding:18px 20px;margin:16px 0;
+  box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 2px 10px rgba(80,60,20,.06)}
+/* form */
+.row{display:flex;flex-wrap:wrap;gap:14px 18px;align-items:flex-end;margin-bottom:12px}
+label{display:flex;flex-direction:column;font-size:14px;color:var(--ink2);gap:4px}
+.opt{font-size:12px}
+input,select{font:inherit;font-size:15px;color:var(--ink);background:#fffdf6;border:1px solid var(--line);border-radius:4px;padding:6px 8px;min-width:0}
+#y{width:110px} #name{width:150px} #t{min-width:170px}
+fieldset.seg{border:1px solid var(--line);border-radius:4px;padding:2px 10px 6px;margin:0;display:flex;gap:12px}
+fieldset.seg legend{font-size:13px;color:var(--ink2);padding:0 4px}
+fieldset.seg label{flex-direction:row;align-items:center;gap:4px;color:var(--ink);font-size:15px}
+label.chk{flex-direction:row;align-items:center;gap:6px;padding-bottom:8px}
+.actions{align-items:center}
+button{font:inherit;font-size:15px;border-radius:4px;padding:7px 22px;cursor:pointer;letter-spacing:.2em}
+button.primary{background:var(--zhu);color:#fff;border:1px solid var(--zhu)}
+button.primary:hover{background:#9a2f22}
+button.ghost{background:transparent;color:var(--zhu);border:1px solid var(--zhu);letter-spacing:.05em}
+.err{color:var(--zhu);font-size:14px}
+/* chart */
+.chart-tip{font-size:13px;color:var(--ink2);margin-bottom:8px}
+.chart-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.chart{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(4,minmax(150px,auto));
+  border:2px solid var(--ink);background:var(--ink);gap:1px;min-width:0}
+.cell{background:#fffaf0;padding:6px 7px 22px;position:relative;cursor:pointer;font-size:13px;line-height:1.45;transition:background .15s}
+.cell:hover{background:#fff3df}
+.cell.tri{background:#fbe8dc}
+.cell.self{background:var(--zhu-soft);box-shadow:inset 0 0 0 2px var(--zhu)}
+.majors{display:flex;flex-wrap:wrap;gap:2px 8px}
+.star{white-space:nowrap}
+.major .sn{font-weight:700;font-size:15px;color:var(--zhu)}
+.major .sn.dim{color:#8a5a50}
+.br{font-size:11px;color:var(--ink2);margin-left:1px}
+.minors{display:flex;flex-wrap:wrap;gap:0 7px;margin-top:2px;color:var(--ink)}
+.minors .bad{color:#6b5f55}
+.adj{font-size:11px;color:#8b8073;margin-top:2px}
+.mg{display:inline-block;font-style:normal;font-size:11px;line-height:15px;min-width:15px;text-align:center;color:#fff;border-radius:3px;margin-left:2px;vertical-align:1px;padding:0 1px}
+.mg-禄{background:var(--lu)} .mg-权{background:var(--quan)} .mg-科{background:var(--ke)} .mg-忌{background:var(--ji)}
+.pfoot{position:absolute;left:7px;right:7px;bottom:4px;display:flex;justify-content:space-between;align-items:baseline;font-size:12px}
+.pname{color:#fff;background:var(--ink);padding:0 5px;border-radius:2px;letter-spacing:.05em}
+.cell.ming .pname{background:var(--zhu)}
+.pgz{color:var(--ink2)}
+.decade{color:var(--gold)}
+.shen{font-size:11px;color:var(--zhu);border:1px solid var(--zhu);border-radius:2px;padding:0 2px;margin-left:3px}
+.center{grid-column:2/4;grid-row:2/4;background:#fdf8ec;padding:14px 16px;font-size:14px;cursor:default;display:flex;flex-direction:column;justify-content:center}
+.center h3{margin:0 0 6px;font-size:17px;letter-spacing:.1em;text-align:center}
+.center dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:0}
+.center dt{color:var(--ink2)}
+.center dd{margin:0}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--ink2);margin-top:10px}
+/* reading */
+.reading h2{font-size:21px;letter-spacing:.12em;margin:6px 0 4px;text-align:center}
+.reading .sub{text-align:center;color:var(--ink2);font-size:13px;margin:0 0 10px}
+.reading h3{font-size:17px;margin:22px 0 6px;padding-left:10px;border-left:4px solid var(--zhu)}
+.reading p{margin:6px 0;text-align:justify}
+.reading .k{color:var(--zhu);font-weight:700}
+.reading .note{color:var(--ink2);font-size:14px}
+.foot{text-align:center;font-size:13px;color:var(--ink2);padding:10px 16px 36px;max-width:900px;margin:0 auto}
+.foot p{margin:4px 0}
+
+@media (max-width:900px){
+  .top{padding-top:24px} .top h1{font-size:23px;letter-spacing:.1em}
+  main{padding:8px 10px 20px}
+  .card{padding:14px 12px}
+  .chart{min-width:620px;grid-template-rows:repeat(4,minmax(128px,auto))}
+  .cell{font-size:12px;padding:5px 5px 20px}
+  .major .sn{font-size:13.5px}
+  .center{font-size:12.5px;padding:10px}
+  .chart-tip::after{content:"（手机上可左右滑动命盘）"}
+  #name{width:130px}
+}

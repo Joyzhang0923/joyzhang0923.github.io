@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>紫微斗数 · 排盘与解读</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>紫微斗数 · 排盘与解读</h1>
+  <p class="disclaimer">传统文化学习参考，非预测，不作决策依据</p>
+</header>
+
+<main>
+<section class="card form-card">
+  <form id="f" autocomplete="off">
+    <div class="row">
+      <label><span>姓名<span class="opt">（可选）</span></span><input id="name" maxlength="20" placeholder="可不填"></label>
+      <fieldset class="seg"><legend>性别</legend>
+        <label><input type="radio" name="gender" value="女" checked>女</label>
+        <label><input type="radio" name="gender" value="男">男</label>
+      </fieldset>
+      <fieldset class="seg"><legend>历法</legend>
+        <label><input type="radio" name="cal" value="solar" checked>公历</label>
+        <label><input type="radio" name="cal" value="lunar">农历</label>
+      </fieldset>
+    </div>
+    <div class="row">
+      <label>出生年<input id="y" type="number" min="1900" max="2100" placeholder="如 1990" required></label>
+      <label>月<select id="m" required></select></label>
+      <label>日<select id="d" required></select></label>
+      <label id="leapWrap" class="hidden chk"><input type="checkbox" id="leap">闰月</label>
+      <label>时辰<select id="t" required></select></label>
+    </div>
+    <div class="row actions">
+      <button type="submit" class="primary">排盘</button>
+      <button type="button" id="demo" class="ghost">载入示例</button>
+      <span id="err" class="err"></span>
+    </div>
+  </form>
+</section>
+
+<section id="out" class="hidden">
+  <div class="card chart-card">
+    <div class="chart-tip">点击任一宫位，查看其三方四正（本宫·对宫·三合两宫）</div>
+    <div class="chart-scroll"><div id="chart" class="chart"></div></div>
+    <div class="legend">
+      <span><i class="mg mg-禄">禄</i>化禄</span><span><i class="mg mg-权">权</i>化权</span><span><i class="mg mg-科">科</i>化科</span><span><i class="mg mg-忌">忌</i>化忌</span>
+      <span class="lg-b">庙旺得利平不陷 = 星曜亮度</span>
+    </div>
+  </div>
+  <article id="reading" class="card reading"></article>
+</section>
+</main>
+
+<footer class="foot">
+  <p>传统文化学习参考，非预测，不作决策依据。解读文字为规则式自动拼装，仅反映传统星曜含义的一般说法。</p>
+  <p>排盘算法：<a href="https://github.com/SylarLong/iztro" rel="noopener">iztro</a>（MIT License），已随页面本地打包。</p>
+</footer>
+
+<script src="iztro.bundle.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

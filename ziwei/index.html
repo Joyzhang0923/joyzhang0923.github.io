@@ -52,15 +52,37 @@
     </div>
   </div>
   <article id="reading" class="card reading"></article>
+  <section id="aiCard" class="card ai-card hidden">
+    <h2>AI 深度解读（Gemini）</h2>
+    <p class="sub">把上面的完整命盘交给 Google Gemini，生成一份分节的深度解读</p>
+    <div id="aiKeyRow" class="ai-row">
+      <label class="ai-key">你的 Gemini API Key<input id="aiKey" type="password" autocomplete="off" spellcheck="false" placeholder="粘贴以 AIza 开头的 Key"></label>
+      <button type="button" id="aiSaveKey" class="ghost">保存</button>
+    </div>
+    <div id="aiKeySaved" class="ai-row hidden">
+      <span class="ai-saved">已保存 Key：<code id="aiKeyTail"></code></span>
+      <button type="button" id="aiClearKey" class="ghost">清除 Key</button>
+    </div>
+    <p class="note ai-tip">Key 只保存在本机浏览器，不上传；需能访问 Google 的网络。没有 Key 可到 <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio</a> 免费申请，或直接用「复制提示词」。</p>
+    <div class="ai-row">
+      <label>模型<select id="aiModel"></select></label>
+      <button type="button" id="aiGo" class="primary">生成 AI 解读</button>
+      <button type="button" id="aiStop" class="ghost hidden">停止</button>
+      <button type="button" id="aiCopy" class="ghost">复制提示词</button>
+    </div>
+    <div id="aiStatus" class="ai-status" aria-live="polite"></div>
+    <div id="aiOut" class="reading ai-out"></div>
+  </section>
 </section>
 </main>
 
 <footer class="foot">
-  <p>传统文化学习参考，非预测，不作决策依据。解读文字为规则式自动拼装，仅反映传统星曜含义的一般说法。</p>
+  <p>传统文化学习参考，非预测，不作决策依据。解读文字为规则式自动拼装，仅反映传统星曜含义的一般说法；AI 深度解读由访客自己的 Gemini Key 在浏览器内直接生成，本站不经手、不保存。</p>
   <p>排盘算法：<a href="https://github.com/SylarLong/iztro" rel="noopener">iztro</a>（MIT License），已随页面本地打包。</p>
 </footer>
 
 <script src="iztro.bundle.js"></script>
+<script src="ai.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

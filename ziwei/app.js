@@ -249,6 +249,8 @@
     $('out').classList.remove('hidden');
     renderChart(name);
     renderReading(name);
+    window.__ziwei = { chart: chart, name: name };
+    try { window.dispatchEvent(new CustomEvent('ziwei:chart', { detail: window.__ziwei })); } catch (e) { /* old browsers */ }
     $('out').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
